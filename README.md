@@ -16,7 +16,6 @@ Solo founder building at the intersection of **quantitative trading**, **quantum
 
 | Project | Description |
 |---------|-------------|
-| [PerpLog](https://perplog.com) | Trading journal for Hyperliquid perpetuals traders |
 | [AmavSophro](https://amavsophro.com) | Mind-body wellness practice (sophrology coaching) |
 | Sophrea | AI-powered sophrology app *(in development)* |
 
